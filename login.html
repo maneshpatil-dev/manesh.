@@ -1,0 +1,135 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<title>Premium Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+}
+
+.box{
+    width:340px;
+    padding:30px;
+    border-radius:20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    color:white;
+}
+
+img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    margin-bottom:15px;
+    border:2px solid white;
+}
+
+h2{
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+.input-box{
+    margin-bottom:15px;
+    text-align:left;
+}
+
+.input-box label{
+    font-size:13px;
+    opacity:0.8;
+}
+
+.input-box input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    background:rgba(255,255,255,0.2);
+    color:white;
+}
+
+.input-box input::placeholder{
+    color:#ddd;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.links{
+    margin-top:15px;
+    font-size:13px;
+}
+
+.links a{
+    color:#fff;
+    text-decoration:none;
+    opacity:0.8;
+}
+
+.links a:hover{
+    opacity:1;
+    text-decoration:underline;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<img src="brocode.png" alt="Profile">
+
+<h2>Welcome Back 👑</h2>
+
+<div class="input-box">
+    <label>Username</label>
+    <input type="text" placeholder="Enter Username">
+</div>
+
+<div class="input-box">
+    <label>Password</label>
+    <input type="password" placeholder="Enter Password">
+</div>
+
+<button>Login</button>
+
+<div class="links">
+    <a href="#">Forgot Password?</a> |
+    <a href="#">Create Account</a>
+</div>
+
+</div>
+
+</body>
+</html>
